@@ -1,0 +1,11 @@
+<mvc:View controllerName="logali.employees.controller.MainView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Shell id="idShell">
+        <Page id="idPage" title="{i18n>title}">
+            <content>
+                <Text id="idHolaMundoText" text="Hola Mundo"></Text>
+            </content>
+        </Page>
+    </Shell>
+</mvc:View>
