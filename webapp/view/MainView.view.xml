@@ -1,10 +1,22 @@
 <mvc:View controllerName="logali.employees.controller.MainView"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
     <Shell id="idShell">
         <Page id="idPage" title="{i18n>title}">
             <content>
-                <Text id="idHolaMundoText" text="Hola Mundo"></Text>
+                <HBox id="idHBox">
+                    <Label id="idEmployeeLabel" labelFor="idEmployeeInput" text="{i18n>labelsEmployees}" class="sapUiSmallMargin" design="Bold"/>
+                    <Input id="idEmployeeInput" maxLength="6" width="200px" class="sapUiSmallMarginEnd" liveChange="onInputEmployeeLiveChange"/>
+                    <Label id="idCountryLabel" labelFor="slCountry" text="{i18n>labelsCountry}" class="sapUiSmallMargin" visible="false"/>
+                    <Select id="idSelect" forceSelection="false" visible="false">
+                        <items>
+                            <core:Item id="idUnitedStatesItem" key='US' text="{i18n>countryUS}"/>
+                            <core:Item id="idUnitedKindomItem" key='UK' text="{i18n>countryUK}"/>
+                            <core:Item id="idSpainItem" key='ES' text="{i18n>countryES}"/>
+                        </items>
+                    </Select>
+                </HBox>
             </content>
         </Page>
     </Shell>
